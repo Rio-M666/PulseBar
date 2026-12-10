@@ -1,0 +1,24 @@
+name: Build macOS App
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build PulseBar
+        run: ./build.sh
+
+      - name: Verify app bundle
+        run: |
+          test -x build/PulseBar.app/Contents/MacOS/PulseBar
+          test -f build/PulseBar.app/Contents/Info.plist
+          test -f build/PulseBar.app/Contents/Resources/AppIcon.icns
+          codesign --verify --deep --strict build/PulseBar.app
