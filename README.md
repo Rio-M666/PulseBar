@@ -9,6 +9,12 @@
 
 リソース監視、開発者向けキャッシュ掃除、ポモドーロ集中タイマー、スリープ防止を 1 つのポップオーバーに凝縮しています。外部ライブラリや Xcode プロジェクトは一切不要で、Xcode Command Line Tools のみでビルドできます。
 
+## スクリーンショット
+
+| モニター | 掃除（キャッシュ削除） | 集中（ポモドーロ） |
+| :---: | :---: | :---: |
+| ![モニター画面](docs/screenshots/monitor.png) | ![掃除画面](docs/screenshots/cleaner.png) | ![集中画面](docs/screenshots/focus.png) |
+
 ---
 
 ## 主な機能
